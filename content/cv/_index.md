@@ -27,7 +27,7 @@ I am a numerical geophysicist and ARC DECRA Fellow at the Research School of Ear
 - **DECRA Fellowship** (Discovery Early Career Researcher Award), Australian Research Council (2025–2028)
 - Nominated for the **J. G. Russell Award** of the Australian Academy of Science as the top-ranked DECRA applicant of the year in the Sciences (2025)
 - **ANU Futures Scheme 2.0**, Australian National University (2023–2028)
-- Fellow of the Institute for Water Futures, ANU (2024–present)
+- Fellow of the Institute for Water Futures, ANU (2024–present), member of its leadership team (2025–present)
 - Affiliated Investigator, Australian Centre for Excellence in Antarctic Science (ACEAS) (2022–present)
 - Computers & Geosciences Research Scholarship Award, International Association for Mathematical Geosciences (2019)
 
@@ -38,7 +38,7 @@ Total value of grants on which I am an investigator: **about AUD 13.0 million**.
 - **ARC Research Hub for Geodynamic Pathways to Critical Resources (GeoPath)** (IH260100045): *Australian Research Council*, Industrial Transformation Research Program, AUD 14.6 million over five years (awarded 2026): AUD 3,660,405 from the ARC, AUD 2.75 million partner cash, AUD 2.16 million university cash and AUD 6.03 million in kind. Counted in the total above at AUD 8.57 million (cash only). Director: D. R. Davies; 34 investigators, with **S. Ghelichkhan** as a chief investigator
 - **ARC DECRA Fellowship** (DE250100663): Sea Level in the Mid-Pliocene Warm Period: Unveiling Earth's Mantle Effects. *Australian Research Council*, AUD 563,281 (2025–2028). Sole investigator: **S. Ghelichkhan**
 - **ANU Futures Scheme 2.0**: *Australian National University*, AUD 500,000 (2023–2028). Sole investigator: **S. Ghelichkhan**
-- **From Space to Ground: Modelling Australia's Water Dynamics through Remote Sensing and Land Surface Modelling** (P3-49). *SmartSat CRC*, AUD 506,033 (2025–2026). CIs: **S. Ghelichkhan** (leads the research), P. Tregoning (project leader), L. Maubant, R. McGirr
+- **From Space to Ground: Modelling Australia's Water Dynamics through Remote Sensing and Land Surface Modelling** (P3-49). *SmartSat CRC*, AUD 506,033 (2025–2026). CIs: **S. Ghelichkhan** (led the research), P. Tregoning (project leader), L. Maubant, R. McGirr
 - **CoastRI GIA Modelling**: *AuScope*, 2023 NCRIS RIIP, AUD 1,418,350 (2024–2027). CIs: D. R. Davies, **S. Ghelichkhan**, A. Gibson, M. Hoggard
 - **Next Generation Sea-Level Modelling**: *Geoscience Australia*, AUD 150,000 (2022–2027). CIs: M. Hoggard, **S. Ghelichkhan**
 - **G-ADOPT: Geodynamic Adjoint Optimisation Platform**: *Australian Research Data Commons (ARDC)*, AUD 1,303,700 total project funding (2021–2023). CIs: D. R. Davies, **S. Ghelichkhan**, M. Hoggard, M. Sambridge
@@ -87,7 +87,7 @@ Total value of grants on which I am an investigator: **about AUD 13.0 million**.
 - **EGU General Assembly**, May 2026, Vienna: Geodynamics Division Outstanding Early Career Scientist Award Lecture
 - **ETH Zurich**, 2025, Zurich
 - **EGU General Assembly**, May 2025, Vienna: Unveiling Late Cenozoic dynamic topography evolution using non-linear adjoint models (invited)
-- **International Union of Geodesy and Geophysics General Assembly**, 2024, New Delhi (invited)
+- **IUGG Conference on Mathematical Geophysics**, June 2024, Mumbai (invited)
 - **EGU General Assembly**, 2023, Vienna: The Earth surface as a window into the asthenosphere and deeper mantle (invited)
 - **AGU Fall Meeting**, December 2021, session Integrative Perspectives on Present-day Mantle Structure (invited)
 - **EarthByte Group**, September 2021, School of Geosciences, University of Sydney
